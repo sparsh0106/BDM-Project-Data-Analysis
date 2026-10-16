@@ -1,50 +1,20 @@
-# 📊 Business Data Management (BDM) — Sales & Revenue Data Analysis
+# B2B Sales and Revenue Analysis
 
-Exploratory data analysis and visualization notebook created for the **Business Data Management (BDM)** capstone project. This repository analyzes monthly B2B account-level sales performance across April–September (H1 FY 2025–26) to identify seasonal demand patterns, revenue concentration, and top-performing customer accounts.
+A Business Data Management coursework notebook exploring monthly account sales from April through September. The analysis aggregates monthly revenue, ranks high-value accounts, and visualizes trends for the FY 2025–26 project period.
 
----
+## Data requirement
 
-## 📂 Repository Structure
+The source sales dataset is not included in this repository. Before running the notebook, place an authorized, cleaned CSV named `data.csv` in the project root. The notebook expects monthly columns named `Apr`, `May`, `Jun`, `Jul`, `Aug`, and `Sep`, along with the account fields used in the analysis.
 
-- `analysis.ipynb`: End-to-end Jupyter Notebook containing data ingestion, monthly aggregation, top-customer ranking, summary statistics, and revenue visualizations.
-- `README.md`: Project overview and analytical summary.
+Do not commit confidential customer or company information without permission.
 
----
+## Run locally
 
-## 🔍 Key Analyses Performed
+```bash
+git clone https://github.com/sparsh0106/BDM-Project-Data-Analysis.git
+cd BDM-Project-Data-Analysis
+python -m pip install pandas numpy matplotlib seaborn jupyter
+jupyter notebook analysis.ipynb
+```
 
-1. **Monthly Sales Aggregation (Apr–Sep FY 25–26)**:
-   - Computes total and average monthly billing across all active accounts from April through September.
-   - Visualizes monthly revenue trajectories using `matplotlib` bar charts with non-scientific scalar formatting.
-2. **Customer Concentration & Pareto Ranking**:
-   - Identifies the **Top 5 Revenue-Generating Accounts** overall (`Total Amt.`) and month-by-month (`nlargest(5, ...)`).
-   - Evaluates customer dependency and month-over-month volatility across key B2B clients.
-3. **Descriptive Statistics**:
-   - Computes monthly means, medians, and variance across customer segments to support inventory and working-capital planning.
-
----
-
-## 🚀 Getting Started
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/sparsh0106/BDM-Project-Data-Analysis.git
-   cd BDM-Project-Data-Analysis
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   pip install pandas numpy matplotlib seaborn jupyter
-   ```
-
-3. **Run the notebook**:
-   Place your cleaned sales dataset as `data.csv` in the project root and launch:
-   ```bash
-   jupyter notebook analysis.ipynb
-   ```
-
----
-
-## 👤 Author
-
-**Sparsh Agarwal** — [GitHub](https://github.com/sparsh0106) · [LinkedIn](https://www.linkedin.com/in/sparsh-agarwal-4b443b304/)
+Run the notebook cells in order after checking that the CSV columns match the expected names.
