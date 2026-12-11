@@ -18,3 +18,9 @@ jupyter notebook analysis.ipynb
 ```
 
 Run the notebook cells in order after checking that the CSV columns match the expected names.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
